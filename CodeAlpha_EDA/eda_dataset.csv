@@ -1,0 +1,21 @@
+Product,Category,Price,Sales,Rating,Year,Gender
+Laptop,Electronics,55000,120,4.5,2020,Male
+Smartphone,Electronics,30000,250,4.2,2021,Female
+Shoes,Fashion,2500,90,3.8,2020,Male
+T-Shirt,Fashion,1200,150,4.0,2021,Female
+Washing Machine,Home Appliances,32000,80,4.3,2022,Male
+Refrigerator,Home Appliances,45000,70,4.4,2021,Female
+Mixer Grinder,Home Appliances,3800,110,4.1,2020,Female
+Watch,Fashion,1800,95,3.9,2022,Male
+TV,Electronics,42000,140,4.6,2023,Female
+Headphones,Electronics,2200,200,4.3,2022,Male
+Jacket,Fashion,3500,130,4.1,2023,Female
+Oven,Home Appliances,15000,60,4.0,2023,Male
+Keyboard,Electronics,1200,180,4.2,2021,Female
+Jeans,Fashion,2100,140,4.0,2022,Male
+Air Conditioner,Home Appliances,52000,65,4.5,2023,Female
+Tablet,Electronics,25000,130,4.1,2020,Female
+Sandals,Fashion,900,85,3.7,2021,Male
+Cooler,Home Appliances,9000,75,3.9,2020,Female
+Monitor,Electronics,11000,160,4.4,2022,Male
+Blender,Home Appliances,2800,95,,2021,Female
